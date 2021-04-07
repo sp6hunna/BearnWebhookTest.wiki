@@ -1,3 +1,1 @@
-Welcome to the BearnWebhookTest wiki!
-
-Bearnardo Webhook
+Testing Webhook
